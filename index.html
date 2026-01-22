@@ -4,11 +4,29 @@
   <head>
     <meta charset="utf-8">
     <title>Change Calculator</title>
+    <link rel="stylesheet" href="Styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
   </head>
   <body>
-    <!-- Write your markup here -->
+     <div class="container">
+<label for="sales-amount">Sales Amount</label>
+<input type="number" id="sales-amount">
 
-    <!-- Don't forget to add your <script> tag here -->
+<label for="amount-received">Amount Received</label>
+<input type="number" id="amount-received">
+<button id="calculate-btn">Calculate</button>
+<section>
+  <h2>Change Due</h2>
 
+  <p>Dollars: <span id="dollars">0</span></p>
+  <p>Quarters: <span id="quarters">0</span></p>
+  <p>Dimes: <span id="dimes">0</span></p>
+  <p>Nickels: <span id="nickels">0</span></p>
+  <p>Pennies: <span id="pennies">0</span></p>
+</section>
+</div>
+<script src="main.js"></script>
   </body>
 </html>
